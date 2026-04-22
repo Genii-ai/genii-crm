@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LSC-{####}",
+ "creation": "2026-04-20 10:00:00.000000",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "config_name",
+  "is_default",
+  "section_break_weights",
+  "location_weight",
+  "lot_size_weight",
+  "zoning_weight",
+  "motivation_weight",
+  "budget_weight",
+  "column_break_total",
+  "total_weight"
+ ],
+ "fields": [
+  {
+   "fieldname": "config_name",
+   "fieldtype": "Data",
+   "label": "Config Name",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Is Default"
+  },
+  {
+   "fieldname": "section_break_weights",
+   "fieldtype": "Section Break",
+   "label": "Score Weights"
+  },
+  {
+   "fieldname": "location_weight",
+   "fieldtype": "Percent",
+   "label": "Location Weight",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lot_size_weight",
+   "fieldtype": "Percent",
+   "label": "Lot Size Weight",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zoning_weight",
+   "fieldtype": "Percent",
+   "label": "Zoning Weight",
+   "reqd": 1
+  },
+  {
+   "fieldname": "motivation_weight",
+   "fieldtype": "Percent",
+   "label": "Motivation Weight",
+   "reqd": 1
+  },
+  {
+   "fieldname": "budget_weight",
+   "fieldtype": "Percent",
+   "label": "Budget Weight",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_total",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_weight",
+   "fieldtype": "Percent",
+   "label": "Total Weight",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-20 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Genii CRM",
+ "name": "Lead Score Config",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

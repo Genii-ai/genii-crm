@@ -1,0 +1,107 @@
+{
+ "add_total_row": 1,
+ "columns": [
+  {
+   "fieldname": "sales_person",
+   "fieldtype": "Link",
+   "label": "Sales Person",
+   "options": "Sales Person",
+   "width": 150
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory",
+   "width": 150
+  },
+  {
+   "fieldname": "stage",
+   "fieldtype": "Data",
+   "label": "Stage",
+   "width": 150
+  },
+  {
+   "fieldname": "total_pipeline_value",
+   "fieldtype": "Currency",
+   "label": "Total Pipeline Value",
+   "width": 150
+  },
+  {
+   "fieldname": "weighted_forecast",
+   "fieldtype": "Currency",
+   "label": "Weighted Forecast",
+   "width": 150
+  },
+  {
+   "fieldname": "deals_count",
+   "fieldtype": "Int",
+   "label": "Deals Count",
+   "width": 120
+  },
+  {
+   "fieldname": "closing_this_month",
+   "fieldtype": "Currency",
+   "label": "Closing This Month",
+   "width": 150
+  }
+ ],
+ "creation": "2026-04-20 10:00:00.000000",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "default": "",
+   "fieldname": "sales_person",
+   "fieldtype": "Link",
+   "label": "Sales Person",
+   "mandatory": 0,
+   "options": "Sales Person",
+   "wildcard_filter": 0
+  },
+  {
+   "default": "",
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "mandatory": 0,
+   "options": "Territory",
+   "wildcard_filter": 0
+  },
+  {
+   "default": "",
+   "fieldname": "sales_stage",
+   "fieldtype": "Select",
+   "label": "Sales Stage",
+   "mandatory": 0,
+   "options": "\nProspecting\nQualification\nProposal/Quotation\nNegotiation\nClosed Won\nClosed Lost",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{}",
+ "letter_head": "",
+ "modified": "2026-04-20 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Genii CRM",
+ "name": "Pipeline Value Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Opportunity",
+ "report_name": "Pipeline Value Report",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Sales User"
+  },
+  {
+   "role": "Sales Manager"
+  },
+  {
+   "role": "System Manager"
+  }
+ ]
+}

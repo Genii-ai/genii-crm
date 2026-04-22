@@ -1,0 +1,6 @@
+include genii_crm/**/*.json
+include genii_crm/**/*.py
+include genii_crm/**/*.md
+include genii_crm/**/*.css
+include genii_crm/**/*.js
+recursive-include genii_crm/public *
